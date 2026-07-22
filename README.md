@@ -1,5 +1,3 @@
-# Real-Time-Edge-AI-Vision-Pipeline-NVIDIA-Jetson-C-
-
 # Real-Time Edge AI Vision Pipeline (NVIDIA Jetson / C++)
 
 An ultra-low latency, real-time object detection and tracking pipeline implemented in native **C++**, **CUDA**, and **TensorRT**. Built for NVIDIA Jetson micro-architectures (Jetson Nano / Orin Nano), this project bypasses high-level Python runtime overhead to maximize throughput and achieve sub-millisecond frame processing using zero-copy memory management.
